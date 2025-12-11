@@ -56,12 +56,14 @@ body {
     left: 50%;
     transform: translateX(-50%);
     top: -30px;
+    flex-shrink: 0;
 }
 
 /* espaçamento entre os links */
 .nav-links-esquerda, .nav-links-direita {
     display: flex;
     gap: 25px;
+    align-items: center;
 }
 
 .nav-links-esquerda {
@@ -70,6 +72,14 @@ body {
 
 .nav-links-right {
     margin-left: auto; /* Empurra a nav-left para o centro */
+}
+
+.main-header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 40px;
+    width: 100%;
 }
 
 .main-header a {
@@ -82,6 +92,10 @@ body {
 
 .main-header a:hover {
     color: var(--cor-amarela);
+}
+
+.menu-toggle{
+    display: none;
 }
 
 .tela-cheia {
@@ -172,15 +186,6 @@ body {
 }
 
 /* Botões */
-button{
-    all: unset;
-}
-
-.menu-toggle {
-    display: none; 
-}
-
-
 .btn {
     display: inline-block;
     padding: 15px 35px;
@@ -213,7 +218,6 @@ button{
     font-size: 1.5rem;
     cursor: pointer;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    /* display: none; Escondido por padrão, JavaScript exibe quando necessário */
     transition: background-color 0.3s, transform 0.2s;
     z-index: 1000;
 }

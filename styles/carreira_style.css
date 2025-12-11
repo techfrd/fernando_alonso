@@ -248,10 +248,46 @@ body {
     color: var(--cor-amarela);
 }
 
+.le-mans{
+    text-decoration: none;
+    color: var(--cor-amarela);
+    padding: 6px;
+    border-radius: 13px;
+    background-color: #222;
+}
+
+.le-mans:hover{
+    background-color: var(--cor-texto);
+    color: #022623;
+    transition: all .2s;
+}
+
+
 button{
     all: unset;
 }
 
 .menu-toggle {
     display: none; 
+}
+
+.btn-acao {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: var(--cor-verde);
+    color: var(--cor-texto);
+    border: none;
+    padding: 18px;
+    border-radius: 30px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.2s;
+    z-index: 1000;
+}
+
+.btn-acao:hover {
+    background-color: var(--cor-verde-escuro);
+    transform: scale(1.05);
 }

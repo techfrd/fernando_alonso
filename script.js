@@ -10,7 +10,5 @@ document.addEventListener('DOMContentLoaded', function() {
                 behavior: 'smooth' 
             });
         });
-    } else {
-        console.error("O elemento com ID 'btnVoltarAoTopo' não foi encontrado.");
     }
 });
