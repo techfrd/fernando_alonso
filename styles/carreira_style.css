@@ -1,0 +1,257 @@
+:root {
+    --cor-verde: #00665e; 
+    --cor-preta: #121212; 
+    --cor-verde-escuro:#013531;
+    --cor-amarela: #cedc00; 
+    --cor-texto: #f5f5f5; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    color: var(--cor-preta);
+    font-family: "Roboto", sans-serif;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 80px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    height: 200px;
+}
+
+.header-logo {
+    height: 250px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -30px;
+}
+
+/* espaçamento entre os links */
+.nav-links-esquerda, .nav-links-direita {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links-esquerda {
+    margin-right: auto; /* Empurra a nav-right para a ponta */
+}
+
+.nav-links-right {
+    margin-left: auto; /* Empurra a nav-left para o centro */
+}
+
+.main-header a {
+    color: var(--cor-preta);
+    text-decoration: none;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.main-header a:hover{
+    color: var(--cor-verde);
+}
+
+.padding-header {
+    padding-top: 150px; /* Garante espaço para o header grande */
+}
+
+.secao-carreira-detalhada {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 80px 20px;
+}
+
+.titulo-secao-carreira {
+    font-size: 3.5rem;
+    color: var(--cor-amarela);
+    text-align: center;
+    margin-bottom: 20px;
+    padding-top: 40px;
+}
+
+.introducao-carreira {
+    font-size: 18px;
+    color: var(--cor-preta);
+    text-align: center;
+    margin-bottom: 60px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bloco-carreira {
+    margin-bottom: 70px;
+    padding: 40px;
+    background-color: var(--cor-verde); /* Contraste */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.bloco-carreira h2 {
+    font-size: 32px;
+    color: var(--cor-texto);
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--cor-amarela);
+    padding-bottom: 10px;
+}
+
+.grid-titulos {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas */
+    gap: 30px;
+    align-items: center;
+}
+
+.card-titulo {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 8px;
+    height: 100%;
+}
+
+.card-titulo h3 {
+    color: var(--cor-amarela);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.lista-momentos {
+    list-style-type: decimal; 
+    padding-left: 20px;
+}
+
+.lista-momentos li {
+    margin-bottom: 10px;
+    color: var(--cor-texto);
+}
+
+.card-imagem {
+    text-align: center;
+}
+
+.img-card-full {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid var(--cor-verde);
+}
+
+.legenda-imagem {
+    font-style: italic;
+    color: var(--cor-amarela);
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+
+.bloco-linha-tempo {
+    background-color: var(--cor-preta);
+    border: 1px solid var(--cor-verde-escuro);
+}
+
+.tabela-responsiva {
+    overflow-x: auto;
+}
+
+.tabela-carreira-detalhada {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela-carreira-detalhada thead th {
+    background-color: var(--cor-amarela);
+    color: var(--cor-preta);
+    padding: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1rem;
+}
+
+.tabela-carreira-detalhada tbody td {
+    padding: 12px;
+    border-bottom: 1px solid #222;
+    color: var(--cor-texto);
+}
+
+.tabela-carreira-detalhada tbody tr:nth-child(odd) {
+    background-color: var(--cor-verde-escuro);
+}
+
+.linha-destaque {
+    background-color: rgba(0, 102, 94, 0.4); 
+    font-weight: bold;
+    color: var(--cor-amarela) !important;
+}
+
+.linha-destaque td {
+    color: var(--cor-amarela) !important;
+}
+
+.flex-desafios {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.texto-desafios {
+    flex: 2;
+}
+
+.imagem-desafios {
+    flex: 2;
+    text-align: center;
+}
+
+.img-card-le-mans {
+    max-width: 100%;
+    border-radius: 8px;
+    border: 2px solid var(--cor-amarela);
+}
+
+.lista-desafios {
+    padding: 0;
+    margin-top: 20px;
+}
+
+
+.lista-desafios li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.main-footer{
+    background-color: var(--cor-verde-escuro);
+    padding: 30px;
+    text-align: center;
+    color: var(--cor-texto);
+}
+
+.links-uteis > a{
+    text-decoration: none;
+    color: var(--cor-amarela);
+}
+
+button{
+    all: unset;
+}
+
+.menu-toggle {
+    display: none; 
+}

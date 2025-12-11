@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Carreira</title>
+        <link rel="stylesheet" href="styles/carreira_style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+<body>
+    <header class="main-header" id="mainHeader">
+        <!-- Logo Alonso -->
+        <a href="index.html" class="logo">
+            <img src="img/fernando-alonso-logo-removebg-preview.svg" alt="Logo Fernando Alonso" class="header-logo">
+        </a>
+        
+        <!-- links esquerda -->
+        <nav class="nav-links-esquerda">
+            <a href="carreira.html">carreira</a>
+            <a href="#equipes">equipes</a>
+            <a href="estatisticas.html">estatísticas</a>
+        </nav>
+
+        <!-- links direita -->
+        <nav class="nav-links-direita">
+            <a href="contato.html">contato</a>
+            <button class="menu-toggle" id="btnMenuToggle"><i class="fa-solid fa-bars"></i></button>
+        </nav>
+
+    </header>
+
+    <main class="secao-principal padding-header">
+        <section class="secao-carreira-detalhada">
+            
+            <h1 class="titulo-secao-carreira">a carreira do vovô garoto</h1>
+            <p class="introducao-carreira">
+                Mais de duas décadas de paixão e velocidade. A trajetória de Alonso na Fórmula 1 é uma história de determinação inigualável, marcada por dois títulos mundiais e inúmeros desafios.
+            </p>
+
+            <div class="bloco-carreira bloco-titulos">
+                <h2>Bicampeão mundial</h2>
+                <div class="grid-titulos">
+                    <div class="card-titulo">
+                        <h3>Títulos Mundiais</h3>
+                        <ol class="lista-momentos">
+                            <li>2005 - Renault</li>
+                            <li>2006 - Renault</li>
+                        </ol>
+                    </div>
+                    <div class="card-imagem">
+                        <img src="img/fernando_comemorando.webp" alt="Alonso celebrando o título" class="img-card-full">
+                        <p class="legenda-imagem">Alonson comemorando seu título mundial</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bloco-carreira bloco-linha-tempo" id="equipes">
+                <h2>linha do tempo por equipes</h2>
+
+                <div class="tabela-responsiva" >
+                    <table class="tabela-carreira-detalhada" >
+                        <thead>
+                            <tr><th>Equipe</th><th>Anos</th><th>Melhor Posição</th><th>Pódios</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Minardi</td><td>2001</td><td>10º</td><td>0</td></tr>
+                            <tr><td>Renault</td><td>2003-2006</td><td>1º (15x)</td><td>37</td></tr>
+                            <tr><td>McLaren</td><td>2007</td><td>1º (4x)</td><td>12</td></tr>
+                            <tr><td>Renault</td><td>2008-2009</td><td>1º (2x)</td><td>4</td></tr>
+                            <tr><td>Ferrari</td><td>2010-2014</td><td>1º (11x)</td><td>44</td></tr>
+                            <tr><td>MacLaren</td><td>2015-2018</td><td>5º</td><td>0</td></tr>
+                            <tr><td>Alpine</td><td>2021-2022</td><td>3º</td><td>1</td></tr>
+                            <tr class="linha-destaque"><td>Aston Martin</td><td>2023-Presente</td><td>2º</td><td>8</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="bloco-carreira bloco-desafios">
+                <h2>aventuras fora da F1</h2>
+                <div class="flex-desafios">
+                    <div class="texto-desafios">
+                        <p>Alonso expandiu seu legado para além da Fórmula 1, buscando a 'Tríplice Coroa' do automobilismo (Vitória no GP de Mônaco, 24 Horas de Le Mans e Indy 500).</p>
+                        <ul class="lista-desafios">
+                            <li>Vencedor das *24 Horas de Le Mans* (2018).</li>
+                            <li>Participação nas *500 Milhas de Indianápolis*.</li>
+                            <li>Participação no *Rally Dakar*.</li>
+                        </ul>
+                    </div>
+                    <div class="imagem-desafios">
+                        <img src="img/24h_lemans.jpeg" alt="Fernando Alonso na 24 Horas de Le Mans" class="img-card-le-mans">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Desenvolvido por Fernando, Demetrio, Rafael e Victor | Projeto Web &copy; 2025</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

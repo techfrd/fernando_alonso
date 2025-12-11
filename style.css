@@ -1,0 +1,224 @@
+
+:root {
+    --cor-verde: #00665e; 
+    --cor-preta: #121212; 
+    --cor-verde-escuro:#013531;
+    --cor-amarela: #cedc00; 
+    --cor-texto: #f5f5f5; 
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-preta);
+    color: var(--cor-texto);
+    font-family: "Roboto", sans-serif;
+}
+
+.video-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.video-fundo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* faz que o vídeo cubra toda a tela */
+    transition: opacity 1s ease-in;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 80px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    height: 200px;
+}
+
+
+.header-logo {
+    height: 250px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -30px;
+}
+
+/* espaçamento entre os links */
+.nav-links-esquerda, .nav-links-direita {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links-esquerda {
+    margin-right: auto; /* Empurra a nav-right para a ponta */
+}
+
+.nav-links-right {
+    margin-left: auto; /* Empurra a nav-left para o centro */
+}
+
+.main-header a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+.main-header a:hover {
+    color: var(--cor-amarela);
+}
+
+.tela-cheia {
+    min-height: 100vh;
+    padding-top: 80px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.conteudo-principal-centro {
+    position: relative;
+    z-index: 5;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.conteudo-principal-centro h1 {
+    font-size: 5rem;
+    font-weight: 900;
+    letter-spacing: 5px;
+    color: var(--cor-texto);
+    margin-bottom: 10px;
+}
+
+.conteudo-principal-centro p {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+
+.main-footer{
+    background-color: var(--cor-verde-escuro);
+    padding: 30px;
+    text-align: center;
+    color: var(--cor-texto);
+}
+
+
+.card {
+    background: #f8f8f8;
+    padding: 25px;
+    border-radius: 12px;
+    width: 280px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* historia */
+
+.historia-alonso {
+    background-color: #eee; 
+    color: var(--cor-preta); 
+    padding: 60px 0;
+    box-shadow: 0 4px 8px var(--cor-sombra); 
+}
+
+.historia-alonso h2 {
+    font-size: 2.5rem;
+    color: var(--cor-verde);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.bloco-historia {
+    margin: 50px;
+    padding: 20px;
+    border-left: 5px solid var(--cor-verde);
+    background-color: #e7e7e7;
+    border-radius: 4px;
+    box-shadow: 10px 10px 27px -15px rgba(0, 0, 0, 0.544);
+}
+
+.bloco-historia h3 {
+    color: var(--cor-verde);
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+}
+
+.bloco-historia p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* Botões */
+button{
+    all: unset;
+}
+
+.menu-toggle {
+    display: none; 
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px; 
+    transition: background-color 0.3s, transform 0.2s;
+    text-transform: uppercase;
+}
+
+.botao_principal {
+    background-color: var(--cor-verde);
+    color: var(--cor-texto);
+}
+
+.botao_principal:hover {
+    background-color: var(--cor-verde-escuro);
+    transform: translateY(-2px);
+}
+
+.btn-acao {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: var(--cor-verde);
+    color: var(--cor-texto);
+    border: none;
+    padding: 18px;
+    border-radius: 30px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    /* display: none; Escondido por padrão, JavaScript exibe quando necessário */
+    transition: background-color 0.3s, transform 0.2s;
+    z-index: 1000;
+}
+
+.btn-acao:hover {
+    background-color: var(--cor-verde-escuro);
+    transform: scale(1.05);
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Fernando Alonso</title>
+    <link rel="shortcut icon" href="logo_fernando-alonso.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/contato.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header class="main-header" id="mainHeader">
+        <a href="index.html" class="logo">
+            <img src="img/fernando-alonso-logo-removebg-preview.svg" alt="Logo Fernando Alonso" class="header-logo">
+        </a>
+        
+        <nav class="nav-links-esquerda">
+            <a href="carreira.html">carreira</a>
+            <a href="carreira.html">equipes</a>
+            <a href="estatisticas.html">estatísticas</a>
+        </nav>
+
+        <nav class="nav-links-direita">
+            <a href="contato.html">contato</a>
+            <button class="menu-toggle" id="btnMenuToggle"><i class="fa-solid fa-bars"></i></button>
+        </nav>
+    </header>
+
+    <main class="secao-principal secao-contato">
+        <div class="container form-container">
+            <h2>Fale com a Equipe</h2>
+            <p>Envie sua mensagem e retornaremos o mais breve possível. Campos com * são obrigatórios.</p>
+
+            <form id="formContato" class="formulario" action="#" method="POST">
+                
+                <div class="form-grupo">
+                    <label for="nome">Nome Completo*</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="email">E-mail*</label>
+                    <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto">
+                        <option value="">Selecione um assunto</option>
+                        <option value="sugestao">Sugestão de Conteúdo</option>
+                        <option value="parceria">Parceria/Mídia</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="outros">Outros</option>
+                    </select>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="mensagem">Mensagem*</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="telefone">Telefone (Opcional)</label>
+                    <input type="text" id="telefone" name="telefone" placeholder="(87) 97766-5544" pattern="^\(?\d{2}\)?\s?\d{4,5}-?\d{4}$">
+                    <small>Formato: (87) 97766-5544</small>
+                </div>
+                
+                <button type="submit" class="btn botao_principal">Enviar Mensagem</button>
+
+            </form>
+        </div>
+    </main>
+    
+    <footer class="main-footer">
+        <p>Desenvolvido por Fernando, Demetrio, Rafael e Victor | Projeto Web &copy; 2025</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
